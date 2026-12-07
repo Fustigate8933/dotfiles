@@ -1,0 +1,45 @@
+{
+  "lastChangelogVersion": "1.7.0",
+  "extensions": ["-builtin:mcp"],
+  "packages": [
+    "npm:pi-mcp-adapter",
+    "npm:pi-memory-md",
+    "npm:context-mode",
+    "npm:pi-web-access",
+    "npm:pi-codex-goal",
+    "npm:pi-agent-browser-native",
+    "npm:pi-double-esc",
+    "npm:@hypabolic/pi-hypa",
+    "npm:@feniix/pi-notion",
+    "npm:@fadouse/pi-math",
+    "npm:pi-google-services",
+    "npm:remote-pi",
+    "npm:pi-subagents",
+    "npm:pi-provider-kiro@0.12.1"
+  ],
+  "theme": "sonokai",
+  "tuiMode": "fullscreen",
+  "fullscreenCopyOnSelect": false,
+  "editorPaddingX": 1,
+  "terminal": {
+    "showTerminalProgress": false,
+    "images": "kitty"
+  },
+  "steeringMode": "one-at-a-time",
+  "followUpMode": "one-at-a-time",
+  "transport": "auto",
+  "defaultProvider": "kiro",
+  "defaultModel": "auto",
+  "defaultThinkingLevel": "high",
+  "hideThinkingBlock": true,
+  "extensionChangelogVersions": {
+    "{\"source\":\"npm:pi-mcp-adapter\",\"scope\":\"user\"}": "7.0.1",
+    "{\"source\":\"npm:pi-memory-md\",\"scope\":\"user\"}": "0.1.38",
+    "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.48.0",
+    "{\"source\":\"npm:pi-codex-goal\",\"scope\":\"user\"}": "0.7.11",
+    "{\"source\":\"npm:pi-agent-browser-native\",\"scope\":\"user\"}": "0.9.47",
+    "{\"source\":\"npm:@feniix/pi-notion\",\"scope\":\"user\"}": "4.0.2",
+    "{\"source\":\"npm:pi-subagents\",\"scope\":\"user\"}": "0.90.0"
+  },
+  "deviceId": "be205fc7-06fc-4823-be04-a1861e5e8632"
+}
