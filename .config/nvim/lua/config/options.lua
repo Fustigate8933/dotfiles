@@ -29,6 +29,19 @@ vimopt.scrolloff = 8
 vimopt.undofile = true -- retain undo history even after closing files
 vimopt.undodir = vim.fn.stdpath("data") .. "/undodir"
 vimopt.splitright = true
+-- don't auto-continue comment leaders on new lines (Enter, o, O)
+vimopt.formatoptions:remove({ "o", "r" })
+
+-- runtime ftplugins re-add "o"/"r" via `setlocal formatoptions+=croql`; strip
+-- them again after the FileType ftplugin has run
+local NoCommentLeaderGrp = vim.api.nvim_create_augroup("NoCommentLeaderGrp", { clear = true })
+vim.api.nvim_create_autocmd("FileType", {
+    group = NoCommentLeaderGrp,
+    pattern = "*",
+    callback = function()
+        vim.opt_local.formatoptions:remove({ "o", "r" })
+    end,
+})
 
 vim.cmd [[inoremap <C-BS> <C-w>]]
 vim.keymap.set("v", "<C-c>", '"+y')
