@@ -1,6 +1,8 @@
 {
-  "lastChangelogVersion": "1.7.0",
-  "extensions": ["-builtin:mcp"],
+  "lastChangelogVersion": "1.9.1",
+  "extensions": [
+    "-builtin:mcp"
+  ],
   "packages": [
     "npm:pi-mcp-adapter",
     "npm:pi-memory-md",
@@ -15,7 +17,10 @@
     "npm:pi-google-services",
     "npm:remote-pi",
     "npm:pi-subagents",
-    "npm:pi-provider-kiro@0.12.1"
+    "npm:pi-provider-kiro@0.12.1",
+    "git:github.com/Fustigate8933/pi-piazza",
+    "npm:bladebro",
+    "npm:pi-antigravity"
   ],
   "theme": "sonokai",
   "tuiMode": "fullscreen",
@@ -41,5 +46,6 @@
     "{\"source\":\"npm:@feniix/pi-notion\",\"scope\":\"user\"}": "4.0.2",
     "{\"source\":\"npm:pi-subagents\",\"scope\":\"user\"}": "0.90.0"
   },
-  "deviceId": "be205fc7-06fc-4823-be04-a1861e5e8632"
+  "deviceId": "be205fc7-06fc-4823-be04-a1861e5e8632",
+  "radiusIntroShown": true
 }
