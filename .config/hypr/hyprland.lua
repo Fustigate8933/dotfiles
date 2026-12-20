@@ -218,7 +218,7 @@ local window_rules = {
     {
         name = "windowrule-4",
         float = true,
-        match = { class = "^(wechat.exe)$" },
+        match = { class = "^wechat" },
     },
     {
         name = "windowrule-5",
@@ -242,7 +242,8 @@ local window_rules = {
     {
         name = "windowrule-8",
         tile = true,
-        match = { title = "^LINE$" },
+        workspace = "name:wechat",
+        match = { title = "^LINE" },
     },
     {
         name = "windowrule-9",
