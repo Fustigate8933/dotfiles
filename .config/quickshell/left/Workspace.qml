@@ -162,7 +162,9 @@ Item {
                       id: sourceImg
                       anchors.fill: parent
                       source: {
-                        const icon = Quickshell.iconPath(appClass.toLowerCase(), true);
+                        const icon = Quickshell.iconPath(appClass, true)
+                          || Quickshell.iconPath(appClass.toLowerCase(), true)
+                          || Quickshell.iconPath(appClass.split(".").pop().toLowerCase(), true);
                         if (icon && icon.length > 0) return icon;
                         return Qt.resolvedUrl("../assets/arch_logo.png");
                       }

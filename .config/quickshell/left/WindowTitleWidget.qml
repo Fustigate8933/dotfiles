@@ -91,7 +91,9 @@ Item {
         let wl = root.focusedToplevel.wayland;
         let cls = ipc ? (ipc.class || ipc.initialClass || "") : (wl ? (wl.appId || "") : "");
         if (cls === "") return "";
-        const icon = Quickshell.iconPath(cls.toLowerCase(), true);
+        const icon = Quickshell.iconPath(cls, true)
+          || Quickshell.iconPath(cls.toLowerCase(), true)
+          || Quickshell.iconPath(cls.split(".").pop().toLowerCase(), true);
         if (icon && icon.length > 0) return icon;
         return Qt.resolvedUrl("../assets/arch_logo.png");
       }
